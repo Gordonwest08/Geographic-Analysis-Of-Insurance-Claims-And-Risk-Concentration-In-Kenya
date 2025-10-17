@@ -1,0 +1,51 @@
+region,claim_reason,claim_count
+Eldoret,Accident,58
+Eldoret,Medical,23
+Eldoret,Theft,19
+Eldoret,Fire,12
+Eldoret,"Natural Disaster",7
+Kisumu,Accident,47
+Kisumu,Medical,29
+Kisumu,Theft,26
+Kisumu,Fire,12
+Kisumu,"Natural Disaster",6
+Kitale,Accident,41
+Kitale,Medical,38
+Kitale,Theft,21
+Kitale,Fire,12
+Kitale,"Natural Disaster",11
+Machakos,Accident,32
+Machakos,Medical,23
+Machakos,Theft,14
+Machakos,Fire,10
+Machakos,"Natural Disaster",3
+Malindi,Accident,38
+Malindi,Medical,24
+Malindi,Theft,19
+Malindi,Fire,15
+Malindi,"Natural Disaster",4
+Mombasa,Accident,48
+Mombasa,Medical,44
+Mombasa,Theft,17
+Mombasa,Fire,11
+Mombasa,"Natural Disaster",1
+Nairobi,Accident,20
+Nairobi,Theft,14
+Nairobi,Medical,10
+Nairobi,Fire,4
+Nairobi,"Natural Disaster",1
+Nakuru,Accident,48
+Nakuru,Medical,16
+Nakuru,Theft,11
+Nakuru,Fire,6
+Nakuru,"Natural Disaster",3
+Nyeri,Accident,40
+Nyeri,Medical,28
+Nyeri,Theft,22
+Nyeri,Fire,8
+Nyeri,"Natural Disaster",4
+Thika,Accident,62
+Thika,Theft,21
+Thika,Medical,19
+Thika,Fire,13
+Thika,"Natural Disaster",4
